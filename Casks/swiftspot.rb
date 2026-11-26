@@ -1,6 +1,6 @@
 cask "swiftspot" do
-  version "1.2.0"
-  sha256 "723627eff12985631373ae365b72077253e479cef301bb8855af5ecee24b191d"
+  version "1.2.1"
+  sha256 "781db7f6ef287d91cf48a120331dcae17d29fdc1641640c79edb966eeb746955"
 
   url "https://github.com/hanzpo/swiftspot/releases/download/v#{version}/SwiftSpot-#{version}.zip"
   name "SwiftSpot"
